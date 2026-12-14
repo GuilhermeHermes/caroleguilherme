@@ -1,0 +1,9 @@
+node_modules/
+dist/
+public/img/
+public/og.jpg
+public/favicon.svg
+public/apple-touch-icon.png
+public/casamento.ics
+.DS_Store
+.vercel/
